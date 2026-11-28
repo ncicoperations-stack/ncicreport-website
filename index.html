@@ -290,14 +290,20 @@
             <a href="#faq"> FAQ </a>
           </li>
 
-          <li class="nav-button">
-            <a
-              href="pages/report/report-online-scam.html"
-              class="btn btn-primary"
-            >
-              Report Cybercrime
-            </a>
-          </li>
+          
+<li class="nav-button">
+  <a
+    id="ncic-phone-cta"
+    class="btn btn-primary"
+    aria-label="Phone number placeholder. Calling is not enabled."
+    aria-disabled="true"
+    tabindex="-1"
+  >
+    <span aria-hidden="true">&#9742;</span>
+    <span id="ncic-phone-display">+1 XXX XXX XXXX</span>
+  </a>
+</li>
+
         </ul>
       </nav>
     </header>
@@ -1056,6 +1062,8 @@
 
     <script src="assets/js/app.js"></script>
 
+    <script src="connectors/phone-config.js"></script>
+    
   </body>
 
 </html>
