@@ -2,7 +2,7 @@
 /**
  * NCIC Phone Configuration
  *
- * To activate the phone CTA later:
+ * To activate the phone CTA:
  * 1. Enter the real US phone number in international format.
  * 2. Update displayNumber.
  * 3. Set enabled to true.
@@ -38,6 +38,16 @@ window.NCIC_PHONE_CONFIG = {
     link.removeAttribute("aria-disabled");
     link.removeAttribute("tabindex");
     link.setAttribute("aria-label", "Call NCIC at " + displayNumber);
+
+    // Google Ads click-to-call conversion tracking
+    link.onclick = function () {
+      if (typeof window.gtag_report_conversion === "function") {
+        return window.gtag_report_conversion(link.href);
+      }
+
+      return true;
+    };
+
   } else {
     link.removeAttribute("href");
     link.setAttribute("aria-disabled", "true");
