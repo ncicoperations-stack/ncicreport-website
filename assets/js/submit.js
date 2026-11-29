@@ -123,7 +123,7 @@ console.log("Reference:", result.reference);
                 window.NCIC_CONFIG.storageKey
 
             );
-
+            sessionStorage.setItem("ncic-lead-conversion-pending", "1");
             window.location.href =
                 "/pages/confirmation/success.html";
 
