@@ -472,7 +472,18 @@ document.addEventListener("DOMContentLoaded", () => {
     <script src="../../assets/js/analytics.js"></script>
 
     <script src="../../assets/js/app.js"></script>
+    <script>
+  (function () {
+    if (sessionStorage.getItem("ncic-lead-conversion-pending") === "1") {
+      sessionStorage.removeItem("ncic-lead-conversion-pending");
 
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: "ncic_report_submit"
+      });
+    }
+  })();
+</script>
   </body>
 
 </html>
