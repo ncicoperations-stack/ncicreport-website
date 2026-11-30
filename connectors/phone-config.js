@@ -11,9 +11,9 @@
  */
 
 window.NCIC_PHONE_CONFIG = {
-  number: "",
-  displayNumber: "+1 XXX XXX XXXX",
-  enabled: false
+  number: "+18885333159",
+  displayNumber: "+1 888-533-3159",
+  enabled: true
 };
 
 (function () {
